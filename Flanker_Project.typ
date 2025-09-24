@@ -346,7 +346,8 @@
 
 
 #show: document => man(
-  runninghead: "SHORT TITLE IN RUNNING HEADER",
+  runninghead: "STABILITY EFFECTS IN AGING",
+  font: ("Arial",),
   numberdepth: 3,
   document,
 )
@@ -365,7 +366,7 @@ outlined:
 false
 , 
 [
-My Title
+Stability effects in difference scores: different meanings with younger and older adults
 ]
 )
 ]
@@ -462,7 +463,7 @@ outlined:
 false
 , 
 [
-My Title
+Stability effects in difference scores: different meanings with younger and older adults
 ]
 )
 ]
@@ -474,28 +475,94 @@ This is my first paragraph. Any section headings in the introduction should be i
 <section-in-introduction>
 #par()[#text(size:0.5em)[#h(0.0em)]]
 #v(-18pt)
-This is a reference (#link(<ref-cohen2003applied>)[#strong[cohen2003applied?];];). And here is another reference (#link(<ref-draheimRoleAttentionControl2022>)[Draheim et al., 2022];)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
+Integer molestie pretium sapien eu pretium. Sed mollis porta est, a consectetur diam iaculis vitae. Maecenas eu nisl sed ligula ultrices molestie sed quis nibh. Duis in porta risus. Sed a lacus eget augue condimentum tempor. Sed lacinia quam sagittis risus sodales volutpat. Integer non vestibulum ligula, eu ultricies erat. Vestibulum in laoreet nunc. Etiam efficitur eros nec nulla gravida, vel porta nisi congue. Mauris lacus erat, vestibulum tincidunt sapien sed, varius tristique massa. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aenean eget vulputate tortor, ut dapibus felis. Nunc vel felis venenatis, egestas ex ac, ornare quam. Quisque gravida, metus sed cursus semper, lectus turpis sagittis est, vel congue magna ipsum at est. Vestibulum convallis, dolor vel mollis facilisis, nulla orci vestibulum nisl, ac aliquet ex velit non massa. Proin id auctor nisl.
+
+In et sapien a lectus blandit dignissim. Aliquam accumsan, sapien et hendrerit volutpat, erat nulla euismod sem, ut feugiat erat ex vitae nibh. Etiam molestie rutrum erat nec hendrerit. Quisque tristique bibendum tristique. Cras ac scelerisque velit, et blandit sem. Vestibulum in risus eros. Maecenas dapibus aliquam urna, eget accumsan arcu pharetra ut. Donec pharetra convallis turpis, non ullamcorper quam.
+
+Nullam ornare interdum enim quis finibus. Nunc ut euismod tellus. Nunc rutrum ultrices dignissim. Donec feugiat lorem vitae consequat dictum. Nullam egestas semper dapibus. Mauris tempus libero sit amet tristique dapibus. Sed pulvinar euismod nisi ac efficitur. Ut lobortis fringilla vestibulum. Vivamus dictum mauris id leo rhoncus viverra. Nunc efficitur sem eu lectus viverra euismod. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Cras eros arcu, imperdiet sit amet lobortis sit amet, aliquet vitae velit.
+
+Aenean tempor diam vitae lectus vehicula eleifend. Aliquam posuere ac tortor eget suscipit. Nulla finibus tempus ipsum ac cursus. Etiam quis vestibulum leo. Sed mattis diam at lacus consectetur dignissim vitae at urna. Suspendisse vel lacus orci. Integer eleifend elementum velit. Nullam faucibus ornare nunc et dignissim. Aliquam iaculis mi ut neque pharetra varius.
+
+This is a reference Burgoyne et al. (#link(<ref-burgoyneNatureMeasurementAttention2023>)[2023];). And here is another reference Draheim et al. (#link(<ref-draheimRoleAttentionControl2022>)[2022];).
 
 = Method
 <method>
 == Participants
 <participants>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
+In et sapien a lectus blandit dignissim. Aliquam accumsan, sapien et hendrerit volutpat, erat nulla euismod sem, ut feugiat erat ex vitae nibh. Etiam molestie rutrum erat nec hendrerit. Quisque tristique bibendum tristique. Cras ac scelerisque velit, et blandit sem. Vestibulum in risus eros. Maecenas dapibus aliquam urna, eget accumsan arcu pharetra ut. Donec pharetra convallis turpis, non ullamcorper quam.
+
 == Measures
 <measures>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
+Aenean tempor diam vitae lectus vehicula eleifend. Aliquam posuere ac tortor eget suscipit. Nulla finibus tempus ipsum ac cursus. Etiam quis vestibulum leo. Sed mattis diam at lacus consectetur dignissim vitae at urna. Suspendisse vel lacus orci. Integer eleifend elementum velit. Nullam faucibus ornare nunc et dignissim. Aliquam iaculis mi ut neque pharetra varius.
+
 == Procedure
 <procedure>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
+Integer molestie pretium sapien eu pretium. Sed mollis porta est, a consectetur diam iaculis vitae. Maecenas eu nisl sed ligula ultrices molestie sed quis nibh. Duis in porta risus. Sed a lacus eget augue condimentum tempor. Sed lacinia quam sagittis risus sodales volutpat. Integer non vestibulum ligula, eu ultricies erat. Vestibulum in laoreet nunc. Etiam efficitur eros nec nulla gravida, vel porta nisi congue. Mauris lacus erat, vestibulum tincidunt sapien sed, varius tristique massa. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aenean eget vulputate tortor, ut dapibus felis. Nunc vel felis venenatis, egestas ex ac, ornare quam. Quisque gravida, metus sed cursus semper, lectus turpis sagittis est, vel congue magna ipsum at est. Vestibulum convallis, dolor vel mollis facilisis, nulla orci vestibulum nisl, ac aliquet ex velit non massa. Proin id auctor nisl.
+
+In et sapien a lectus blandit dignissim. Aliquam accumsan, sapien et hendrerit volutpat, erat nulla euismod sem, ut feugiat erat ex vitae nibh. Etiam molestie rutrum erat nec hendrerit. Quisque tristique bibendum tristique. Cras ac scelerisque velit, et blandit sem. Vestibulum in risus eros. Maecenas dapibus aliquam urna, eget accumsan arcu pharetra ut. Donec pharetra convallis turpis, non ullamcorper quam.
+
 = Results
 <results>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
+Integer molestie pretium sapien eu pretium. Sed mollis porta est, a consectetur diam iaculis vitae. Maecenas eu nisl sed ligula ultrices molestie sed quis nibh. Duis in porta risus. Sed a lacus eget augue condimentum tempor. Sed lacinia quam sagittis risus sodales volutpat. Integer non vestibulum ligula, eu ultricies erat. Vestibulum in laoreet nunc. Etiam efficitur eros nec nulla gravida, vel porta nisi congue. Mauris lacus erat, vestibulum tincidunt sapien sed, varius tristique massa. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aenean eget vulputate tortor, ut dapibus felis. Nunc vel felis venenatis, egestas ex ac, ornare quam. Quisque gravida, metus sed cursus semper, lectus turpis sagittis est, vel congue magna ipsum at est. Vestibulum convallis, dolor vel mollis facilisis, nulla orci vestibulum nisl, ac aliquet ex velit non massa. Proin id auctor nisl.
+
+In et sapien a lectus blandit dignissim. Aliquam accumsan, sapien et hendrerit volutpat, erat nulla euismod sem, ut feugiat erat ex vitae nibh. Etiam molestie rutrum erat nec hendrerit. Quisque tristique bibendum tristique. Cras ac scelerisque velit, et blandit sem. Vestibulum in risus eros. Maecenas dapibus aliquam urna, eget accumsan arcu pharetra ut. Donec pharetra convallis turpis, non ullamcorper quam.
+
+Nullam ornare interdum enim quis finibus. Nunc ut euismod tellus. Nunc rutrum ultrices dignissim. Donec feugiat lorem vitae consequat dictum. Nullam egestas semper dapibus. Mauris tempus libero sit amet tristique dapibus. Sed pulvinar euismod nisi ac efficitur. Ut lobortis fringilla vestibulum. Vivamus dictum mauris id leo rhoncus viverra. Nunc efficitur sem eu lectus viverra euismod. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Cras eros arcu, imperdiet sit amet lobortis sit amet, aliquet vitae velit.
+
+Aenean tempor diam vitae lectus vehicula eleifend. Aliquam posuere ac tortor eget suscipit. Nulla finibus tempus ipsum ac cursus. Etiam quis vestibulum leo. Sed mattis diam at lacus consectetur dignissim vitae at urna. Suspendisse vel lacus orci. Integer eleifend elementum velit. Nullam faucibus ornare nunc et dignissim. Aliquam iaculis mi ut neque pharetra varius.
+
 = Discussion
 <discussion>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
+Integer molestie pretium sapien eu pretium. Sed mollis porta est, a consectetur diam iaculis vitae. Maecenas eu nisl sed ligula ultrices molestie sed quis nibh. Duis in porta risus. Sed a lacus eget augue condimentum tempor. Sed lacinia quam sagittis risus sodales volutpat. Integer non vestibulum ligula, eu ultricies erat. Vestibulum in laoreet nunc. Etiam efficitur eros nec nulla gravida, vel porta nisi congue. Mauris lacus erat, vestibulum tincidunt sapien sed, varius tristique massa. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aenean eget vulputate tortor, ut dapibus felis. Nunc vel felis venenatis, egestas ex ac, ornare quam. Quisque gravida, metus sed cursus semper, lectus turpis sagittis est, vel congue magna ipsum at est. Vestibulum convallis, dolor vel mollis facilisis, nulla orci vestibulum nisl, ac aliquet ex velit non massa. Proin id auctor nisl.
+
+In et sapien a lectus blandit dignissim. Aliquam accumsan, sapien et hendrerit volutpat, erat nulla euismod sem, ut feugiat erat ex vitae nibh. Etiam molestie rutrum erat nec hendrerit. Quisque tristique bibendum tristique. Cras ac scelerisque velit, et blandit sem. Vestibulum in risus eros. Maecenas dapibus aliquam urna, eget accumsan arcu pharetra ut. Donec pharetra convallis turpis, non ullamcorper quam.
+
+Nullam ornare interdum enim quis finibus. Nunc ut euismod tellus. Nunc rutrum ultrices dignissim. Donec feugiat lorem vitae consequat dictum. Nullam egestas semper dapibus. Mauris tempus libero sit amet tristique dapibus. Sed pulvinar euismod nisi ac efficitur. Ut lobortis fringilla vestibulum. Vivamus dictum mauris id leo rhoncus viverra. Nunc efficitur sem eu lectus viverra euismod. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Cras eros arcu, imperdiet sit amet lobortis sit amet, aliquet vitae velit.
+
+Aenean tempor diam vitae lectus vehicula eleifend. Aliquam posuere ac tortor eget suscipit. Nulla finibus tempus ipsum ac cursus. Etiam quis vestibulum leo. Sed mattis diam at lacus consectetur dignissim vitae at urna. Suspendisse vel lacus orci. Integer eleifend elementum velit. Nullam faucibus ornare nunc et dignissim. Aliquam iaculis mi ut neque pharetra varius.
+
 == Limitations and Future Directions
 <limitations-and-future-directions>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
 == Conclusion
 <conclusion>
+#par()[#text(size:0.5em)[#h(0.0em)]]
+#v(-18pt)
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse ornare magna a odio molestie auctor. Nunc cursus felis in est consectetur laoreet. Morbi pulvinar felis sit amet elit iaculis, vulputate pellentesque lectus placerat. Mauris lobortis laoreet nibh et efficitur. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque eu velit faucibus, vestibulum lectus at, iaculis ipsum. Quisque ac laoreet arcu. Fusce vitae venenatis libero. Aliquam imperdiet eget nulla sit amet blandit.
+
 = References
 <references>
 #set par(first-line-indent: 0in, hanging-indent: 0.5in)
 #block[
+#block[
+Burgoyne, A. P., Tsukahara, J. S., Mashburn, C. A., Pak, R., & Engle, R. W. (2023). Nature and measurement of attention control. #emph[Journal of Experimental Psychology: General];, #emph[152];(8), 2369–2402. #link("https://doi.org/10.1037/xge0001408")
+
+] <ref-burgoyneNatureMeasurementAttention2023>
 #block[
 Draheim, C., Pak, R., Draheim, A. A., & Engle, R. W. (2022). The role of attention control in complex real-world tasks. #emph[Psychonomic Bulletin & Review];, #emph[29];(4), 1143–1197. #link("https://doi.org/10.3758/s13423-021-02052-2")
 
